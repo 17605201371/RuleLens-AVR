@@ -1,0 +1,6 @@
+# GPU 部分（4B 局部判断、门控特征、LoRA 训练）：论文使用 vLLM 0.11.0、单张 RTX 4090、BF16
+vllm==0.11.0
+torch
+torchvision
+transformers
+peft

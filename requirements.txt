@@ -1,0 +1,6 @@
+# CPU：版面、读数、规则归纳、复现脚本
+numpy==2.5.0
+scipy==1.18.1
+opencv-python==5.0.0
+Pillow==11.3.0
+torch==2.12.1          # reproduce_dev.py 拟合权重（CPU 即可）
